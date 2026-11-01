@@ -1,0 +1,13 @@
+# This repo is public. Only these files belong in it; everything else in the
+# folder (Thumbs.db, desktop.ini, a stray photo) stays out. publish.js also
+# commits the page and the photo by name, never the whole folder.
+/*
+!/.gitignore
+!/.gitattributes
+!/.nojekyll
+!/README.md
+!/index.html
+!/publish.js
+!/Publish clue photo.bat
+!/photo.jpg
+!/photo.png
